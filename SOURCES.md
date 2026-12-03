@@ -1,6 +1,6 @@
 # Upstream Sources & Attribution Catalog
 
-Dokumen ini memuat atribusi lengkap, pencipta asli (*upstream authors*), lisensi, dan tautan repositori sumber untuk seluruh **202 Agent Skills** dan **12 Server MCP** yang terkurasi di dalam repositori ini.
+Dokumen ini memuat atribusi lengkap, pencipta asli (*upstream authors*), lisensi, dan tautan repositori sumber untuk seluruh **206 Agent Skills** dan **12 Server MCP** yang terkurasi di dalam repositori ini.
 
 Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator multi-mesin (*compilation & distribution framework*). Hak cipta atas masing-masing skill dan perkakas tetap dimiliki sepenuhnya oleh para pencipta aslinya masing-masing.
 
@@ -19,6 +19,7 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 | Skill | Pencipta / Sumber Asli | Rujukan Otoritatif | Repositori Asal | Lisensi |
 | :--- | :--- | :--- | :--- | :--- |
 | `bahasa-inti` | **Alvin Indra** | EYD Edisi V (Kepmendikbudristek 342/M/2022), KBBI Daring VI, Ivan Lanin | [`alvinindra/bahasa-skills`](https://github.com/alvinindra/bahasa-skills) | MIT |
+| `skripsi-ftab-ub` | Ringkasan pedoman TA Sarjana FTAB UB 2026/2027, review September 2026, SK Dekan 103/2026 | [Laman fakultas](https://tab.ub.ac.id/). Minta edisi yang berlaku dari Prodi. | MIT untuk teks skill |
 | `bahasa-peneliti` | **Alvin Indra** | Standar Penulisan Akademik, IMRaD, & Integritas Sitasi | [`alvinindra/bahasa-skills`](https://github.com/alvinindra/bahasa-skills) | MIT |
 | penulisan-ilmiah-sinta | **Komunitas Antigravity & Riset Operasi** | Standar Penulisan Jurnal Bereputasi Sinta 1–3, EYD V, & Anti-Storytelling | Distilasi Panduan Jurnal Terakreditasi Nasional | MIT |
 
@@ -73,7 +74,9 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 ### H. Anti-AI Slop & Universal Prose Refining
 | Skill | Pencipta / Sumber Asli | Repositori Asal | Lisensi |
 | :--- | :--- | :--- | :--- |
-| `humanizer` | **Blader** (Wikipedia Signs of AI writing) | [`blader/humanizer`](https://github.com/blader/humanizer) | MIT |
+| `humanizer` | **Blader**, v4.0.0 | [b48c832f0f809c1b5658edbb838c2521b72f2413](https://github.com/blader/humanizer/tree/b48c832f0f809c1b5658edbb838c2521b72f2413) | [MIT](skills/humanizer/LICENSE) |
+| `humanizer-indonesia` | **Adhiprib**, v1.7.2 | [8ce799baec696be243835842e573c1a2b6631d32](https://github.com/adhiprib/humanizer-indonesia/tree/8ce799baec696be243835842e573c1a2b6631d32) | [MIT](skills/humanizer-indonesia/LICENSE) |
+| `opencraft-humanizer` | **OpenCraft**, v1.0.0 | [ca4a8301796306c65d9eba55aa517e78ba53a83a](https://github.com/opencraftdev/humanizer/tree/ca4a8301796306c65d9eba55aa517e78ba53a83a) | [MIT](skills/opencraft-humanizer/LICENSE) |
 | `stop-slop` | **Hardik Pandya** | [`hardikpandya/stop-slop`](https://github.com/hardikpandya/stop-slop) | MIT |
 
 ---

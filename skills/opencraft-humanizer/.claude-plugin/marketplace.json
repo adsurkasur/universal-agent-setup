@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "opencraft-humanizer",
+  "owner": {
+    "name": "OpenCraft",
+    "url": "https://github.com/opencraftdev"
+  },
+  "description": "Skill OpenCraft Humanizer, dapat dipasang sebagai plugin Claude Code.",
+  "plugins": [
+    {
+      "name": "opencraft-humanizer",
+      "source": "./",
+      "description": "Menyunting teks berbahasa Indonesia agar terbaca wajar sebagai tulisan akademik manusia, khusus untuk skripsi dan karya ilmiah. Diadaptasi dari panduan \"Signs of AI writing\" (Wikipedia).",
+      "license": "MIT",
+      "keywords": ["menulis", "penyuntingan", "skripsi", "karya-ilmiah", "bahasa-indonesia", "ai-detection", "humanize", "akademik"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "opencraft-humanizer",
+  "description": "Menyunting teks berbahasa Indonesia agar terbaca wajar sebagai tulisan akademik manusia, khusus untuk skripsi dan karya ilmiah. Diadaptasi dari panduan \"Signs of AI writing\" (Wikipedia).",
+  "version": "1.0.0",
+  "author": {
+    "name": "OpenCraft",
+    "url": "https://github.com/opencraftdev"
+  },
+  "homepage": "https://github.com/opencraftdev/humanizer",
+  "repository": "https://github.com/opencraftdev/humanizer",
+  "license": "MIT",
+  "keywords": ["menulis", "penyuntingan", "skripsi", "karya-ilmiah", "bahasa-indonesia", "ai-detection", "humanize", "akademik"]
+}

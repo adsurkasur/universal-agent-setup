@@ -40,7 +40,7 @@ Audit tag: Every routing output or plan emitted by this router should be tagged 
 
 ## 2. Domain Taxonomy & Core Playbooks
 
-Workstation ini memiliki 202 skill terpadu dan 12 server MCP. Gunakan playbook siap pakai berikut untuk tugas multi-langkah:
+Bundel ini menyediakan 206 skill terpadu dan 12 server MCP. Gunakan playbook siap pakai berikut untuk tugas multi-langkah:
 
 ### Playbook A: High-Craft Frontend & Web UI
 **Pemicu**: Membuat tampilan web, dashboard, landing page, komponen React/Next.js, redesign UI, atau perbaikan estetika.
@@ -53,16 +53,20 @@ Workstation ini memiliki 202 skill terpadu dan 12 server MCP. Gunakan playbook s
   6. `playwright` [MCP] (Membuka browser, inspeksi visual, verifikasi interaksi, dan screenshot)
   7. `verification-before-completion` (Verifikasi akhir)
 
-### Playbook B: Penulisan Bahasa Indonesia, Skripsi & Laporan Akademik
-**Pemicu**: Menulis/menyunting naskah berbahasa Indonesia, draf skripsi, tesis, jurnal, proposal, atau laporan bisnis.
-* **Alur Eksekusi**:
-  1. ahasa-inti (Kaidah EYD V ketat: larangan koma sebelum *sehingga*, larangan em dash hiasan, kata baku KBBI)
-  2. ahasa-peneliti (Khusus naskah ilmiah: larangan sitasi halu, latar belakang berbasis data & research gap)
-  3. penulisan-ilmiah-sinta (Khusus naskah jurnal Sinta 1–3: arsitektur kalimat bebas storytelling/cerpen & bebas arkaisme, keutuhan alinea ≥3 kalimat, glosarium teknik/agroindustri)
-  4. paper-lookup + pubmed-database / literature-search-openalex (Pencarian literatur kredibel)
-  5. scientific-writing (Struktur bab IMRaD & narasi ilmiah)
-  6. 	ypst (Typesetting PDF presisi tinggi super cepat) atau docx/cademic-pptx
-  7. project-logger (Pencatatan sesi)
+### Playbook B: Penulisan dan Penyuntingan Akademik
+
+Pilih skill berdasarkan keluaran dan masalah yang diminta. Untuk permintaan yang menyebut skill tertentu, ikuti pilihan pengguna.
+
+| Kebutuhan | Pilihan utama |
+|---|---|
+| Sistematika, format, atau sitasi proposal dan skripsi FTAB UB | `skripsi-ftab-ub`. Tentukan tahap dan edisi, lalu baca referensi yang diperlukan. Untuk profil September 2026, gunakan APA 7 lokal. |
+| Penyuntingan prosa umum | `humanizer` (Blader). |
+| Keluwesan dan ketepatan bahasa Indonesia | `humanizer-indonesia` (Adhiprib). |
+| Gaya akademik khusus, seperti klaim berlebihan atau atribusi kabur | `opencraft-humanizer`. |
+
+Muat satu humanizer sebagai pilihan awal. Tambahkan skill lain hanya bila ada aspek berbeda yang belum tertangani. Jangan memuat ketiganya secara otomatis atau menjalankan beberapa putaran penyuntingan yang sama. Pertahankan klaim, data, istilah, sitasi, persamaan dan batas revisi yang disetujui. Dahulukan instruksi proyek dan pedoman institusi.
+
+Pilih `bahasa-inti` untuk masalah kaidah umum, `bahasa-peneliti` untuk struktur argumen ilmiah berbahasa Indonesia, `penulisan-ilmiah-sinta` untuk ketentuan artikel Sinta, atau `scientific-writing` untuk pelaporan ilmiah sesuai kebutuhan. `stop-slop` dapat menggantikan pemeriksaan gaya umum jika lebih cocok. Tambahkan alat pencarian sumber, pemeriksaan dokumen atau pencatatan hanya bila masuk lingkup tugas.
 
 ### Playbook C: Lazy Senior Dev Bugfixing & Refactoring
 **Pemicu**: Menemukan bug, optimasi kode, refactoring, atau membersihkan bloat/over-engineering.

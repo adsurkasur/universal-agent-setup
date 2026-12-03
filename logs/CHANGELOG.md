@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+- Add reusable FTAB UB thesis guidance for the September 2026 profile with local APA 7 and a historical FTP 2022/2023 alternative.
+- Update Blader Humanizer to v4.0.0 and add Adhiprib v1.7.2 and OpenCraft v1.0.0. Document selective routing and refresh the bundle inventory to 206 top-level skills.
+
 ## [1.9.0] - 2026-11-17
 
 ### Added
