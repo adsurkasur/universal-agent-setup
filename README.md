@@ -68,9 +68,7 @@ Seluruh 206 skill tersusun dalam format standar `SKILL.md` (progressive disclosu
 * **Web Testing & Quality Assurance**:
   * `playwright` — Otomasi browser E2E, interaksi klik/form, evaluasi visual, dan tangkapan layar web live.
 * **Anti-AI Writing & Universal Prose Refining**:
-  * `humanizer` — Blader v4.0.0 untuk penyuntingan prosa umum.
-  * `humanizer-indonesia` — Adhiprib v1.7.2 untuk penyuntingan bahasa Indonesia.
-  * `opencraft-humanizer` — OpenCraft v1.0.0 untuk pemeriksaan prosa akademik khusus. Pilih satu humanizer sesuai kebutuhan. [Panduan routing](skills/skill-router/SKILL.md#playbook-b-penulisan-dan-penyuntingan-akademik).
+  * `academic-writing-indonesia` — Penulisan dan penyuntingan akademik Indonesia. Gunakan untuk proposal, skripsi, tesis, artikel dan laporan penelitian.
   * `stop-slop` (`hardikpandya/stop-slop`) — Memotong filler phrases, formula buatan AI, kalimat pasif, dan adverb berlebihan.
 * **Scientific Writing & Documentation**:
   * `typst` — Typesetting modern pengganti LaTeX untuk dokumen ilmiah & laporan berpresisi tinggi.

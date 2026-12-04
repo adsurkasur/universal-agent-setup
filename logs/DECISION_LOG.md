@@ -1,5 +1,9 @@
 # Architecture Decision Log (ADR)
 
+## 4 Desember 2026 · Standar bahasa akademik Indonesia
+
+Atas keputusan pemilik, tiga humanizer dikeluarkan dari distribusi. Paket academic-writing-indonesia dikelola di skills/ dan digunakan untuk tulisan akademik Indonesia. Kebijakan ini mengutamakan logika, presisi, formalitas, efektivitas dan integritas ilmiah. Audit tidak menetapkan hubungan kausal antara alat dan mutu naskah.
+
 ## [DEC-010] Token Optimization & High-Efficiency Developer Stack (RTK & Caveman)
 - **Status**: Accepted
 - **Context**: Long-running agentic development sessions, repetitive test suites (`pytest`, `npm test`, `cargo test`), git inspection (`git log`, `diff`, `status`), and multi-turn refactoring loops heavily bloat the LLM context window. This creates two distinct cost/latency bottlenecks: (1) voluminous raw terminal logs consumed as input tokens, and (2) verbose conversational pleasantries/filler generated as output tokens.

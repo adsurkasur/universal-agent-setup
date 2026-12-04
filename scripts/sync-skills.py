@@ -5,12 +5,15 @@ from pathlib import Path
 import shutil
 
 
+RETIRED_SKILLS = {'humanizer', 'humanizer-indonesia', 'opencraft-humanizer'}
+
+
 def sync(source, home):
     if not source.is_dir() or not any(not p.parent.name.startswith('.') for p in source.glob('*/SKILL.md')):
         raise ValueError(f'No skills found in source hub: {source}')
     targets = [home / r for r in ('.gemini/config/skills', '.gemini/skills', '.claude/skills')]
     copied = 0
-    skills = [p for p in source.iterdir() if not p.name.startswith('.') and (p/'SKILL.md').is_file()]
+    skills = [p for p in source.iterdir() if p.name not in RETIRED_SKILLS and not p.name.startswith('.') and (p/'SKILL.md').is_file()]
     for skill in skills:
         # os.walk follows a junction used as the skill root, as existing hubs do.
         for root, dirs, files in os.walk(skill):

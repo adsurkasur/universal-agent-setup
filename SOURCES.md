@@ -74,9 +74,7 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 ### H. Anti-AI Slop & Universal Prose Refining
 | Skill | Pencipta / Sumber Asli | Repositori Asal | Lisensi |
 | :--- | :--- | :--- | :--- |
-| `humanizer` | **Blader**, v4.0.0 | [b48c832f0f809c1b5658edbb838c2521b72f2413](https://github.com/blader/humanizer/tree/b48c832f0f809c1b5658edbb838c2521b72f2413) | [MIT](skills/humanizer/LICENSE) |
-| `humanizer-indonesia` | **Adhiprib**, v1.7.2 | [8ce799baec696be243835842e573c1a2b6631d32](https://github.com/adhiprib/humanizer-indonesia/tree/8ce799baec696be243835842e573c1a2b6631d32) | [MIT](skills/humanizer-indonesia/LICENSE) |
-| `opencraft-humanizer` | **OpenCraft**, v1.0.0 | [ca4a8301796306c65d9eba55aa517e78ba53a83a](https://github.com/opencraftdev/humanizer/tree/ca4a8301796306c65d9eba55aa517e78ba53a83a) | [MIT](skills/opencraft-humanizer/LICENSE) |
+| `academic-writing-indonesia` | Paket internal dari proyek Skripsi PG Modjopanggoong | [Sumber kanonis](skills/academic-writing-indonesia/SKILL.md) | Internal |
 | `stop-slop` | **Hardik Pandya** | [`hardikpandya/stop-slop`](https://github.com/hardikpandya/stop-slop) | MIT |
 
 ---

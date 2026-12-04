@@ -6,7 +6,7 @@ repo_root = Path(__file__).resolve().parent.parent
 zip_path = repo_root / "agent-setup-bundle.zip"
 
 exclude_dirs = {".git", ".system", "__pycache__", "node_modules", ".gemini"}
-exclude_files = {"agent-setup-bundle.zip"}
+exclude_files = {"agent-setup-bundle.zip", ".git"}
 
 print(f"Rebuilding {zip_path.name} from {repo_root}...")
 
