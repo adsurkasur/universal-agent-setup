@@ -1,5 +1,13 @@
 # Activity Log
 
+## [2026-11-25 11:42 +07:00] - Release v1.10.0: FTAB (FTP) UB Thesis Skill (`skripsi-ftab-ub`) & 203 Skills Milestone
+- **Agent Identity / Role**: Kiro (Integration & QA) + Atlas (Skill Authoring)
+- **Session Goal**: Author a reusable, public-safe skill for FTAB (formerly FTP) Universitas Brawijaya undergraduate thesis writing/formatting/auditing and integrate it into `universal-agent-setup` (203 Unified Skills).
+- **Actions Taken**:
+  1. **Atlas** distilled official FTP/FTAB UB 2022/2023 guidelines and thesis writing/coherence/archiving rules into `skills/skripsi-ftab-ub/` (`SKILL.md` + 3 modular `references/` files) with zero personal or project-specific data.
+  2. **Kiro** audited YAML frontmatter, relative links, whitespace, and public-repo sanitization (`0` sensitive matches), integrated the skill into `skills/skripsi-ftab-ub/`, repaired Playbook B control-character typos in `skills/skill-router/SKILL.md`, and added `skripsi-ftab-ub` routing.
+  3. Updated `README.md`, `SOURCES.md`, `logs/CHANGELOG.md`, and `logs/DECISION_LOG.md` (`[DEC-011]`), rebuilt `agent-setup-bundle.zip`, ran unit tests, and synced locally via `scripts/sync-skills.py`.
+
 ## [2026-11-17 16:25 +07:00] - Release v1.9.0: Token Optimization Suite (RTK & Caveman) & 202 Skills Milestone
 - **Agent Identity / Role**: Antigravity Assistant (AI Systems Architect)
 - **Session Goal**: Study, architect, and integrate the viral token-saving developer stack (RTK by `rtk-ai/rtk` and Caveman by Julius Brussee), establishing the 202 Unified Skills milestone across all local agent workstations and the git repository.
@@ -54,7 +62,7 @@
   1. Diagnosed and fixed fatal deserialization error in ~/.codex/config.toml where [mcp_servers.figma] specified rgs = [] alongside url, causing untagged enum parser failure. Validated fix with codex doctor (0 failures) and codex mcp list (13 enabled servers).
   2. Integrated nti-slop-presentation and verified full 197 skills parity across all 5 directories (~/.agents/skills, ~/.gemini/config/skills, ~/.gemini/skills, ~/.codex/skills, ~/.claude/skills).
   3. Created scripts/merge-configs.py enabling non-destructive JSON and TOML configuration merging with automatic timestamped backups (.bak_<timestamp>), preventing user config loss and syntax errors.
-  4. Registered 
+  4. Registered
 ea (
 ea-agents@6.7.0 mcp) as the 12th universal MCP server across all config templates.
   5. Upgraded scripts/sync-skills.ps1 to high-performance cryptographic SHA-256 validation with line-ending normalization.

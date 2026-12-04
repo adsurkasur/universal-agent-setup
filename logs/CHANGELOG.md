@@ -7,7 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - Add reusable FTAB UB thesis guidance for the September 2026 profile with local APA 7 and a historical FTP 2022/2023 alternative.
-- Update Blader Humanizer to v4.0.0 and add Adhiprib v1.7.2 and OpenCraft v1.0.0. Document selective routing and refresh the bundle inventory to 206 top-level skills.
+- Update Blader Humanizer to v4.0.0 and add Adhiprib v1.7.2 and OpenCraft v1.0.0. Document selective routing for that intermediate revision.
+- Retire the three Humanizer packages from active distribution and route Indonesian academic prose through academic-writing-indonesia. The current bundle contains 204 top-level skills.
+
+## [1.10.0] - 2026-11-25
+
+### Added
+- **1 New Unified Skill (203 Unified Skills Milestone - FTAB/FTP UB Academic Writing)**:
+  - `skripsi-ftab-ub`: Reusable undergraduate thesis (*skripsi* / proposal) skill for Fakultas Teknologi Agroindustri dan Biosistem (FTAB, formerly FTP) Universitas Brawijaya, including `references/pedoman-format-ftab-ub.md`, `references/sitasi-harvard-ftp-dan-rubrik.md`, and `references/audit-kedalaman-dan-koherensi.md`. Covers §5.1–§5.3 formatting, 1-page 4-paragraph `RINGKASAN`/`SUMMARY`, Harvard-FTP citations & 100% bijectivity, `draw.io` 600 dpi diagrams, depth/coherence auditing, `[[MERAH: ...]]` uncertainty tracking, pre-overwrite SHA-256 archiving, and OOXML-safe Excel reference workbook editing.
+
+### Fixed
+- **Skill Router Playbook B**: Fixed escaped control-character typos (`bahasa-inti`, `bahasa-peneliti`, `typst`, `academic-pptx`) and added `skripsi-ftab-ub` to **Playbook B** in `skills/skill-router/SKILL.md`.
 
 ## [1.9.0] - 2026-11-17
 
@@ -50,7 +60,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - nti-slop-presentation: Human-level, non-cliché presentation engineering framework eliminating AI tropes, generic 3D orbs, low-contrast slides, and empty corporate buzzwords.
   - Added sub-skills compose-preview and device-hub to ndroid-cli.
 - **12th Universal Active MCP Server**:
-  - 
+  -
 ea: Reverse Engineer Anything (
 ea-agents@6.7.0 mcp) integrated across all agent templates (Codex TOML, Claude Desktop JSON, Claude Code, and Antigravity).
 - **Non-Destructive Smart Config Merging (scripts/merge-configs.py)**:

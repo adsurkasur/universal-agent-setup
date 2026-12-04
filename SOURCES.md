@@ -22,7 +22,8 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 | `academic-writing-indonesia` | Pemilik proyek Skripsi PG Modjopanggoong | Penyuntingan akademik Indonesia | [Sumber kanonis](skills/academic-writing-indonesia/SKILL.md) | MIT |
 | `skripsi-ftab-ub` | Ringkasan pedoman TA Sarjana FTAB UB 2026/2027, review September 2026, SK Dekan 103/2026 | [Laman fakultas](https://tab.ub.ac.id/). Minta edisi yang berlaku dari Prodi. | MIT untuk teks skill |
 | `bahasa-peneliti` | **Alvin Indra** | Standar Penulisan Akademik, IMRaD, & Integritas Sitasi | [`alvinindra/bahasa-skills`](https://github.com/alvinindra/bahasa-skills) | MIT |
-| penulisan-ilmiah-sinta | **Komunitas Antigravity & Riset Operasi** | Standar Penulisan Jurnal Bereputasi Sinta 1–3, EYD V, & Anti-Storytelling | Distilasi Panduan Jurnal Terakreditasi Nasional | MIT |
+| `penulisan-ilmiah-sinta` | **Komunitas Antigravity & Riset Operasi** | Standar Penulisan Jurnal Bereputasi Sinta 1–3, EYD V, & Anti-Storytelling | Distilasi Panduan Jurnal Terakreditasi Nasional | MIT |
+| `skripsi-ftab-ub` | **Komunitas Akademik FTAB (FTP) UB & Antigravity** | Pedoman TA Sarjana FTP UB 2022/2023, Harvard-FTP, Audit Kedalaman & Koherensi Skripsi | Kurasi Internal Berbasis Pedoman Resmi FTP UB | MIT |
 
 ---
 
@@ -75,6 +76,7 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 ### H. Anti-AI Slop & Universal Prose Refining
 | Skill | Pencipta / Sumber Asli | Repositori Asal | Lisensi |
 | :--- | :--- | :--- | :--- |
+| `academic-writing-indonesia` | Standar bahasa akademik Indonesia | [Sumber kanonis](skills/academic-writing-indonesia/SKILL.md) | MIT |
 | `stop-slop` | **Hardik Pandya** | [`hardikpandya/stop-slop`](https://github.com/hardikpandya/stop-slop) | MIT |
 
 ---
