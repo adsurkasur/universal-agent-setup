@@ -6,6 +6,20 @@ class SkillsSyncTests(unittest.TestCase):
     def run_sync(self, home, source):
         return subprocess.run([sys.executable, str(ROOT/'scripts/sync-skills.py'), '--home', str(home), '--source', str(source)], capture_output=True, text=True)
 
+    def test_retired_packages_in_an_old_hub_are_not_redistributed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = pathlib.Path(tmp)
+            hub = home/'.agents/skills'
+            retired = ['humanizer', 'humanizer-indonesia', 'opencraft-humanizer']
+            for name in retired + ['academic-writing-indonesia']:
+                folder = hub/name
+                folder.mkdir(parents=True)
+                (folder/'SKILL.md').write_text(name)
+            run = self.run_sync(home, hub)
+            self.assertEqual(run.returncode, 0, run.stderr)
+            for target in ['.claude/skills', '.gemini/config/skills', '.gemini/skills']:
+                self.assertEqual({p.name for p in (home/target).iterdir()}, {'academic-writing-indonesia'})
+
     def test_sync_uses_requested_hub_without_creating_codex_copies(self):
         with tempfile.TemporaryDirectory() as tmp:
             home = pathlib.Path(tmp)/'user'; source = pathlib.Path(tmp)/"custom hub's skills"

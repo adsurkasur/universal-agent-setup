@@ -1,6 +1,6 @@
 # Upstream Sources & Attribution Catalog
 
-Dokumen ini memuat atribusi lengkap, pencipta asli (*upstream authors*), lisensi, dan tautan repositori sumber untuk seluruh **206 Agent Skills** dan **12 Server MCP** yang terkurasi di dalam repositori ini.
+Dokumen ini memuat atribusi lengkap, pencipta asli (*upstream authors*), lisensi, dan tautan repositori sumber untuk seluruh **204 Agent Skills** dan **12 Server MCP** yang terkurasi di dalam repositori ini.
 
 Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator multi-mesin (*compilation & distribution framework*). Hak cipta atas masing-masing skill dan perkakas tetap dimiliki sepenuhnya oleh para pencipta aslinya masing-masing.
 
@@ -19,6 +19,7 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 | Skill | Pencipta / Sumber Asli | Rujukan Otoritatif | Repositori Asal | Lisensi |
 | :--- | :--- | :--- | :--- | :--- |
 | `bahasa-inti` | **Alvin Indra** | EYD Edisi V (Kepmendikbudristek 342/M/2022), KBBI Daring VI, Ivan Lanin | [`alvinindra/bahasa-skills`](https://github.com/alvinindra/bahasa-skills) | MIT |
+| `academic-writing-indonesia` | Pemilik proyek Skripsi PG Modjopanggoong | Penyuntingan akademik Indonesia | [Sumber kanonis](skills/academic-writing-indonesia/SKILL.md) | MIT |
 | `skripsi-ftab-ub` | Ringkasan pedoman TA Sarjana FTAB UB 2026/2027, review September 2026, SK Dekan 103/2026 | [Laman fakultas](https://tab.ub.ac.id/). Minta edisi yang berlaku dari Prodi. | MIT untuk teks skill |
 | `bahasa-peneliti` | **Alvin Indra** | Standar Penulisan Akademik, IMRaD, & Integritas Sitasi | [`alvinindra/bahasa-skills`](https://github.com/alvinindra/bahasa-skills) | MIT |
 | penulisan-ilmiah-sinta | **Komunitas Antigravity & Riset Operasi** | Standar Penulisan Jurnal Bereputasi Sinta 1–3, EYD V, & Anti-Storytelling | Distilasi Panduan Jurnal Terakreditasi Nasional | MIT |
@@ -74,7 +75,6 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 ### H. Anti-AI Slop & Universal Prose Refining
 | Skill | Pencipta / Sumber Asli | Repositori Asal | Lisensi |
 | :--- | :--- | :--- | :--- |
-| `academic-writing-indonesia` | Paket internal dari proyek Skripsi PG Modjopanggoong | [Sumber kanonis](skills/academic-writing-indonesia/SKILL.md) | Internal |
 | `stop-slop` | **Hardik Pandya** | [`hardikpandya/stop-slop`](https://github.com/hardikpandya/stop-slop) | MIT |
 
 ---

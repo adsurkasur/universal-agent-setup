@@ -40,7 +40,7 @@ Audit tag: Every routing output or plan emitted by this router should be tagged 
 
 ## 2. Domain Taxonomy & Core Playbooks
 
-Bundel ini menyediakan 206 skill terpadu dan 12 server MCP. Gunakan playbook siap pakai berikut untuk tugas multi-langkah:
+Bundel ini menyediakan 204 skill terpadu dan 12 server MCP. Gunakan playbook siap pakai berikut untuk tugas multi-langkah:
 
 ### Playbook A: High-Craft Frontend & Web UI
 **Pemicu**: Membuat tampilan web, dashboard, landing page, komponen React/Next.js, redesign UI, atau perbaikan estetika.
