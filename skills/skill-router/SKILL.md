@@ -46,8 +46,9 @@ Bundel ini menyediakan 204 skill terpadu dan 12 server MCP. Gunakan playbook sia
 **Pemicu**: Membuat tampilan web, dashboard, landing page, komponen React/Next.js, redesign UI, atau perbaikan estetika.
 * **Alur Eksekusi**:
   1. `writing-plans` (Perencanaan bertahap jika fitur besar)
-  2. `impeccable` + `taste-skill` (Art direction anti-slop & penentuan standar craft/tokens)
-  3. `context7` / `find-docs` [MCP/CLI] + `shadcn-ui` + `tailwind-v4` (Dokumentasi versi mutakhir, scaffolding Radix & arsitektur CSS-first)
+  2. `impeccable` + `taste-skill` + `anti-ui-slop` + `no-slop-ui` (Art direction anti-slop, standar Linear/Stripe, dan finish gates)
+  3. `unslop` (Jika merombak UI lama yang masih terasa generik/AI-slop)
+  4. `context7` / `find-docs` [MCP/CLI] + `shadcn-ui` + `tailwind-v4` (Dokumentasi versi mutakhir, scaffolding Radix & arsitektur CSS-first)
   4. `better-icons` [MCP] (Pencarian dan penulisan SVG ikon langsung ke file)
   5. `framer-motion` / `gsap` (Interaksi mikro, transisi layout, atau animasi timeline)
   6. `playwright` [MCP] (Membuka browser, inspeksi visual, verifikasi interaksi, dan screenshot)
