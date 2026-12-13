@@ -41,8 +41,8 @@ Seluruh 204 skill tersusun dalam format standar `SKILL.md` (progressive disclosu
   * `deck-builder` (Ade Surya Ananda) — Universal presentation engineering framework (Talk & Analytical modes, PptxGenJS, Sharp image aspect-fit, zero manual number binding).
   * `anti-slop-presentation` — Standar presentasi level manusia tanpa klise AI (menghilangkan layout 3 kartu identik, bola orb 3D generik, jargon korporat kosong, dan slide kontras rendah; mengedepankan ritme visual dan bukti nyata).
 * **Kepenulisan Bahasa Indonesia (EYD V & KBBI Anti-Slop)**:
-  * `bahasa-inti` (Alvin Indra / EYD V resmi / KBBI VI) — Kaidah tanda baca presisi (larangan koma sebelum *sehingga/karena/bahwa*, larangan em dash hiasan), kata baku (*silakan, sekadar, risiko, praktik, mengubah*), dan anti-slop bahasa Indonesia (*hiruk pikuk, lanskap, di era digital*).
-  * `bahasa-peneliti` (Alvin Indra) — Khusus karya ilmiah, draf skripsi, tesis, dan jurnal. Larangan keras sitasi halu/fiktif, latar belakang berdata + kesenjangan riset (*research gap*), struktur IMRaD, serta kalimat efektif akademik.
+  * `bahasa-inti` — EYD V, KBBI VI, padanan dan pemeriksaan frasa dalam konteks.
+  * `bahasa-peneliti` — Tahap penelitian, kesesuaian klaim dan sumber, variabel, rumus serta dasar keputusan.
   * `penulisan-ilmiah-sinta` — Standar penulisan naskah artikel jurnal bereputasi Sinta 1–3, arsitektur kalimat saintifik fleksibel tanpa storytelling/cerpen populer, bebas arkaisme kuno, aturan keutuhan alinea (minimal 3 kalimat per paragraf), dan glosarium teknik/agroindustri.
   * `academic-writing-indonesia` — Penulisan dan penyuntingan akademik Indonesia. Gunakan untuk proposal, skripsi, tesis, artikel dan laporan penelitian.
   * `skripsi-ftab-ub` — Proposal dan skripsi FTAB UB menurut profil September 2026, termasuk APA 7, format dokumen dan alternatif FTP 2022/2023.

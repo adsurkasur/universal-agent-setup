@@ -1,6 +1,6 @@
 # Format FTAB 2026/2027
 
-Sumber primer adalah Buku Pedoman Skripsi review September 2026. Nomor berikut adalah halaman cetak dan PDF yang sama. §3.4.1 mengatur proposal dan draf. Persyaratan fisik dan penyerahan akhir mengikuti tahap.
+Sumber primer adalah Buku Pedoman Skripsi review September 2026. Gunakan nomor halaman cetak dan cocokkan dengan label halaman PDF. §3.4.1 mengatur proposal dan draf. Persyaratan fisik dan penyerahan akhir mengikuti tahap.
 
 | Unsur | Ketentuan eksplisit dan pemeriksaan | Lokator |
 |---|---|---|
@@ -11,8 +11,20 @@ Sumber primer adalah Buku Pedoman Skripsi review September 2026. Nomor berikut a
 | Gambar | Simetris, tanpa bingkai tambahan, judul Arial 11 rata tengah satu spasi di bawah, nomor bab–urut tebal, teks tanpa titik akhir. Atribusi setelah judul ditunjukkan pada contoh. §3.6.4e juga menunjukkan keterangan adaptasi terpisah. Figur asli buatan sendiri tidak memerlukan atribusi. Resolusi efektif foto 300 dpi, grafik/line art 600 dpi. Warna RGB atau grayscale sesuai jenis. Format aset yang disebut JPEG, PDF dan TIFF. | 107–110, 115–116. |
 | Persamaan | Cambria Math 11, nomor bab dan urutan, spasi sesuai kebutuhan. Lambang, satuan dan arti dicantumkan. Gunakan notasi matematis dan satuan secara konsisten. | 103, 112–114. |
 | Pagination dan daftar | Bagian awal Romawi kecil, bagian utama Arab, lampiran meneruskan. Nomor tengah bawah. Daftar Isi sampai subbab, spasi tunggal dengan dua spasi antar bab. Daftar tabel/gambar/lampiran/simbol spasi tunggal. Teks §3.1.12 mulai dari Ringkasan, contoh 134 juga memuat persetujuan, riwayat hidup dan keaslian. | 101–102, 110, contoh 134–138. |
-| Pustaka dan lampiran | Terapkan [APA lokal](sitasi-harvard-ftp-dan-rubrik.md). Contoh pustaka memiliki inden gantung, ukuran numerik inden tidak ditetapkan di §3.6.5. Judul lampiran rata kiri, kapital awal kalimat, label dan nomor Arab tebal, judul reguler. | 102, 117–121. |
+| Pustaka dan lampiran | Terapkan [APA lokal](sitasi-apa-ftab-dan-rubrik.md). Contoh pustaka memiliki inden gantung, ukuran numerik inden tidak ditetapkan di §3.6.5. Judul lampiran rata kiri, kapital awal kalimat, label dan nomor Arab tebal, judul reguler. | 102, 117–121. |
 
 ## Penafsiran implementasi
 
 Periksa properti efektif di hasil aktual. Telusuri style dasar, override run, numbering, theme, defaults dan field. Gunakan page break sebelum bab, keep-with-next untuk tajuk/caption yang perlu melekat, dan widow/orphan untuk minimum baris. Periksa kontras dan DPI pada ukuran cetak, pasangan nomor–caption, field daftar yang dimutakhirkan, serta PDF terender. Jika contoh dan norma berbeda, catat kedua lokator dan mintalah keputusan pada kasus yang berdampak. Hindari memakai format catatan tabel untuk sumber gambar tanpa dasar.
+
+## Pemeriksaan penerimaan Word dan PDF
+
+Ditelaah 13 Desember 2026. Hlm. 103 d.8 menyatakan “Tidak menggunakan Spacing Before dan After.” Hlm. 106 g.16 menyatakan “Isi tabel tidak menggunakan Spacing Before dan After.” Terjemahan operasional untuk Word berlaku sebagai berikut.
+
+**Spacing Before 0 pt dan Spacing After 0 pt** untuk paragraf, termasuk isi sel tabel. Nonaktifkan kedua pengaturan otomatis. Dasar profil September 2026, hlm. 103 d.8 dan 106 g.16. Periksa juga spasi baris, paragraf kosong serta jarak sebelum dan sesudah setiap tingkat judul secara terpisah.
+
+1. Telusuri nilai efektif tiap atribut dari pengaturan bawaan dokumen, gaya tabel atau penomoran yang berlaku, rantai gaya paragraf dan pengaturan langsung. Periksa juga nilai berbasis baris dan opsi otomatis. Jika atribut hilang, periksa warisan. Jika tidak dapat ditentukan, verifikasi di Word. Contoh induk After 8 pt dengan turunan tanpa penggantian gagal. Turunan dengan After 0 pt lulus untuk atribut itu jika tidak ada pengaturan lain yang mengalahkannya. Before otomatis pada sel gagal sekalipun angka tersimpan nol.
+2. Periksa spasi baris secara terpisah. Hlm. 103 d.1 menetapkan umum 1,5. Hlm. 105 mengatur transisi antarparagraf. Jangan menyisipkan pemisah untuk meniru jarak antarteks biasa. Bedakan jarak judul bab ke unsur pertama sekitar 2 cm (d.2), urutan tajuk (d.3 dan e), serta subbab ke isi dua spasi (d.4). Jangan mengonversi “dua spasi” menjadi satu nilai pt universal.
+3. Catat per tingkat judul pasangan unsur sebelum dan sesudahnya. Lihat paragraf kosong, tinggi baris, jeda halaman, jangkar, rumus, daftar dan tabel. Paragraf tanpa teks dapat memuat gambar. Jangan menghapusnya. Jika profil memilih isi langsung setelah subjudul, tandai pemisah tambahan meskipun Before dan After nol. Nyatakan perbedaan penafsiran dengan d.4.
+4. Bandingkan PDF pada ukuran halaman dan jenis unsur yang sama. Ukur garis dasar teks hanya sebagai pembanding hasil. Periksa judul bersama minimal dua baris isi serta minimal dua baris di setiap sisi pemenggalan alinea (hlm. 122). Cek pergantian halaman secara visual. Jangan meluluskan dokumen hanya dari XML atau menyamakan jumlah halaman dengan acuan.
+5. Periksa penyebutan setiap tabel dan gambar dalam uraian (hlm. 106 g.15 dan 108 h.16–17), nomor, judul dan keterbacaan. Untuk gambar buatan sendiri tanpa bahan pihak lain, jangan menambah label sumber semu (h.15). Untuk adaptasi, sebutkan sumber dan bentuk penggunaan. Periksa ulang semua daftar dan nomor setelah perenderan.

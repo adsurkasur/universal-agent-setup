@@ -177,3 +177,7 @@ Repositori ini berperan sebagai sistem distribusi, orkestrator, dan kurator mult
 ## ⚖️ 3. Catatan Hak Cipta & Lisensi Pihak Ketiga
 
 Seluruh hak cipta merek dagang (*trademarks*), logo, dan modul piranti lunak yang terdaftar di atas merupakan milik dari pemilik atau institusi aslinya masing-masing. Proyek ini disediakan untuk kemudahan pengembang dalam menyinkronkan lingkungan agen kerja mereka.
+
+## Peninjauan bahasa dan FTAB pada 13 Desember 2026
+
+Adaptasi bahasa-inti dan bahasa-peneliti mempertahankan atribusi di atas. [Versi pembanding](https://github.com/alvinindra/bahasa-skills/tree/3db6504f196f535ee578bd6199c00263336873a3/skills) diperiksa secara selektif. Gunakan [EYD V](https://ejaan.kemendikdasmen.go.id/eyd/), [KBBI VI](https://kbbi.kemendikdasmen.go.id/Beranda/Index) serta rujukan yang ditautkan di setiap skill. Profil FTAB mengacu pada Buku Pedoman Skripsi review September 2026 yang diperiksa secara lokal. Buku dan contoh mahasiswa tidak disertakan dalam distribusi.

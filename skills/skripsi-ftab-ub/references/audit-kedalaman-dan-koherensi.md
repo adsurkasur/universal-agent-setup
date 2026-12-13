@@ -24,3 +24,10 @@ Sumber primer adalah Buku Pedoman Skripsi review September 2026. Kecuali dinyata
 - §1.11a (21–22) mengatur persetujuan pembimbing, pengajuan, verifikasi Prodi, dan seminar sesuai jadwal. Rubrik seminar 29–34 dan skripsi 35–42. Contoh undangan dan daftar hadir 44–45. Rubrik masih menyebut pedoman FTP 2020 pada beberapa butir. Konfirmasi rujukan yang dipakai asesor.
 - §1.11b–1.13 (22–27) membahas pelaksanaan, logbook, ujian, revisi dan yudisium. Ujian mensyaratkan antara lain minimal 138 SKS, IPK 2,00, persetujuan pembimbing dan batas kemiripan 20%. Tahap pascaujian juga memakai batas 20%. Tanyakan cakupan dan konfigurasi pemeriksaan, termasuk ketentuan khusus seminar. Jangka revisi pascaujian satu bulan, dengan konsekuensi bertahap sesuai §1.12g. Contoh formulir 46–48 dan ringkasan deposisi §3.5, 111.
 - §1.15 (28) mengatur sanksi integritas. Ikuti izin data dan persetujuan etik yang relevan. Pastikan arahan spesifik jalur penelitian sebelum menerapkan ketentuan yang tercantum pada jalur lain.
+
+## Uji fungsi sebelum mengubah struktur
+
+- Hlm. 52. Cari penjelasan hubungan variabel, mekanisme, temuan terdahulu dan batas generalisasi. Jika sintesis sudah menyampaikan kerangka pemikiran, jangan otomatis menambah subjudul atau memindahkan lampiran. Bedakan uraian umum dari penerapan metode.
+- Hlm. 53–54. Bedakan batasan cakupan, asumsi penyederhanaan dan prosedur operasional. Satu butir dapat berupa satu kalimat lengkap. Jangan menggenapkan jumlah kalimat dengan pengulangan. Catat terpisah bila ketentuan paragraf naratif menimbulkan konflik.
+- Pemeriksaan metode. Petakan tujuan ke data yang dipakai, asal dan satuan, perangkat yang disetujui, langkah perhitungan, penjelasan simbol, dasar ambang dan aturan keputusan. Bedakan asumsi dari hasil pengukuran serta mesin uji dari alat penelitian. Jangan menyisipkan hasil uji ke rencana.
+- Hlm. 121–122. Periksa satu gagasan per paragraf, hubungan kalimat pendukung, fokus aktif atau pasif dan keterbacaan setelah pemenggalan halaman.
